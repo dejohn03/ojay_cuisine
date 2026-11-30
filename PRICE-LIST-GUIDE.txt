@@ -1,0 +1,24 @@
+OJAY CUISINE PRICE LIST
+
+PART 1: SET UP (one time, easiest on a computer)
+1. Go to sheets.google.com and sign in. Open a blank sheet.
+2. Click File > Import > Upload, and choose ojay-price-list.csv. Choose "Replace spreadsheet".
+3. Click File > Share > Publish to web.
+4. Choose the sheet tab (not "Entire document"), then "Comma-separated values (.csv)".
+5. Click Publish and copy the link.
+6. Open js/config.js. Paste the link between the quotes after priceSheetLink:
+7. Save, then upload the website folder to your web host.
+
+PART 2: CHANGE A PRICE (any time, on your phone)
+1. Open the Google Sheets app and open the price list.
+2. Change the number in the Price column.
+3. Wait about 5 minutes, then refresh the website.
+
+HIDE FOOD THAT HAS FINISHED
+Type No under "Show on website". Type Yes to bring it back.
+
+RULES
+- Change only "Price" and "Show on website".
+- Do not change the names in "Food" or "Size", or the headings in the first row.
+- Anyone with the published link can see this sheet. Put only food and prices in it.
+- A new food, picture or size still has to be added to the website first.
