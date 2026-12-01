@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ojay Cuisine</title>
+<meta name="description" content="Order cakes, jollof rice, small chops and snacks from Ojay Cuisine.">
+<meta name="theme-color" content="#12100e">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Great+Vibes&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Header, footer and page content are filled in by js/app.js -->
+  <div id="notice" class="notice" hidden></div>
+  <header class="header">
+    <div class="wrap header-row">
+      <a href="#home" class="brand"><img src="images/logo.png" alt="" width="40" height="40"><span>Ojay Cuisine</span></a>
+      <a href="#cart" class="cart-link">Cart <span id="cart-count" class="count">0</span></a>
+    </div>
+    <nav class="nav" aria-label="Main"><div class="wrap nav-row" id="nav"></div></nav>
+    <div class="band" aria-hidden="true"></div>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="band" aria-hidden="true"></div>
+    <div class="wrap" id="footer"></div>
+  </footer>
+
+  <!-- Bottom bar on phones, and the "added to cart" message -->
+  <a id="cart-bar" class="cart-bar" href="#cart" hidden></a>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="wrap">Please turn on JavaScript to browse and order from Ojay Cuisine.</p></noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
